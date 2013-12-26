@@ -3,3 +3,4 @@
 * Pedigree https://github.com/jmolloy/pedigree
 * MINIX-1 https://github.com/yankaifyyy/Minix-1
 * Rustic OS https://github.com/pcmattman/rustic/
+* Core64 https://github.com/nerdguy12/core64/tree/master/kernel64/keyboard
