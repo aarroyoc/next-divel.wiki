@@ -6,3 +6,4 @@
 * Core64 https://github.com/nerdguy12/core64/tree/master/kernel64/keyboard
 * Fudge https://github.com/Jezze/fudge
 * Rhombus https://github.com/nickbjohnson4224/rhombus/tree/master
+* Lithiumos https://github.com/BrettMW/lithiumos
