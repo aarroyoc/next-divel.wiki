@@ -1,4 +1,3 @@
-* Memory allocation (ND_Memory)
 * WriteString related functions (ND_WriteString)
 * Call programs (ND_Exec)
 * GUI library (ND_Window via VGA)
