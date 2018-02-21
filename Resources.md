@@ -1,5 +1,5 @@
-* OSDEV.org
-* OSDever.net
+* [OSDEV.org](http://wiki.osdev.org)
+* [OSDEVER.net](http://osdever.net)
 * Pedigree https://github.com/jmolloy/pedigree
 * MINIX-1 https://github.com/yankaifyyy/Minix-1
 * Rustic OS https://github.com/pcmattman/rustic/
