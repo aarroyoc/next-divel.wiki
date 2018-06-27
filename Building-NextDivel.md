@@ -11,31 +11,28 @@ Optionally you can use:
 
 The recommended operating system is Debian or Ubuntu, but should work on another OS if it has the correct tools.
 
-The steps are easy
+**The steps are easy**
+
+Get a copy of NextDivel
 ```sh
 git clone http://github.com/AdrianArroyoCalle/next-divel
 cd next-divel
 ```
-Get a copy of NextDivel
-
+Configure NextDivel
 ```sh
 mkdir build && cd build
 cmake ..
 ```
-Configure NextDivel
-
+Builds and installs the system to next
 ```sh
 make DESTDIR=next install
 ```
-Builds and installs the system to next
-
+Builds the ISO image
 ```sh
 chmod +x iso.sh
 ./iso.sh
 ```
-Builds the ISO image
-
+Runs the ISO on QEMU
 ```sh
 qemu-system-i386 nextdivel.iso
-```
-Runs the ISO on QEMU
+```## 
