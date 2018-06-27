@@ -1,5 +1,5 @@
 Build NextDivel it's so easy. At the moment you'll need:
-* gcc (c, c++ and assembler)
+* gcc (C, C++ and Assembler)
 * binutils
 * ld
 * cmake
@@ -35,4 +35,4 @@ chmod +x iso.sh
 Runs the ISO on QEMU
 ```sh
 qemu-system-i386 nextdivel.iso
-```## 
+```
